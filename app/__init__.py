@@ -1,0 +1,2 @@
+"""Finance backend application package."""
+
